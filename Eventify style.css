@@ -1,0 +1,123 @@
+/* Custom Theme Colors: Black, Neon Green & Dark Grey */
+:root {
+  --bs-primary: #39FF14;        /* Neon Green */
+  --bs-primary-rgb: 57, 255, 20;
+  --bs-secondary: #00F5D4;      /* Neon Cyan */
+  --bs-secondary-rgb: 0, 245, 212;
+  --bs-light: #18181B;          /* Dark Grey */
+  --bs-dark: #09090B;           /* Pitch Black */
+}
+
+body {
+  background-color: #09090B;
+  color: #F4F4F5;
+}
+
+/* Override Text & Background Colors */
+.text-primary { color: var(--bs-primary) !important; }
+.text-secondary { color: var(--bs-secondary) !important; }
+.text-muted { color: #A1A1AA !important; }
+.bg-black { background-color: #09090B !important; }
+.bg-grey { background-color: #141417 !important; }
+.bg-primary { background-color: var(--bs-primary) !important; color: #09090B !important; }
+.bg-secondary { background-color: var(--bs-secondary) !important; color: #09090B !important; }
+
+/* Dark Grey Cards with Subtle Border */
+.card {
+  background-color: #1C1C21;
+  color: #F4F4F5;
+  border: 1px solid #2E2E36;
+}
+
+.neon-border {
+  border: 1px solid rgba(57, 255, 20, 0.45);
+  box-shadow: 0 0 20px rgba(57, 255, 20, 0.15);
+}
+
+/* Custom Neon Buttons & Hover Glow */
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #09090B;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #32e010;
+  border-color: #32e010;
+  color: #09090B;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(57, 255, 20, 0.6);
+}
+
+.btn-secondary {
+  background-color: var(--bs-secondary);
+  border-color: var(--bs-secondary);
+  color: #09090B;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #00d9bc;
+  border-color: #00d9bc;
+  color: #09090B;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(0, 245, 212, 0.6);
+}
+
+.btn-outline-primary {
+  color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #09090B;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(57, 255, 20, 0.6);
+}
+
+/* Hover Lift Effect on Category & Event Cards */
+.category-card,
+.event-card {
+  transition: 0.25s ease;
+}
+
+.category-card:hover,
+.event-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--bs-primary);
+  box-shadow: 0 6px 20px rgba(57, 255, 20, 0.2);
+}
+
+/* Event Card Image & Date Box */
+.event-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.date-box {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: #09090B;
+  color: var(--bs-primary);
+  border: 1px solid var(--bs-primary);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+/* Organizer Banner & Footer */
+.organizer-banner {
+  background-color: #1C1C21;
+}
+
+.footer-section {
+  background-color: #09090B;
+}
