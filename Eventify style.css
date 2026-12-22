@@ -90,7 +90,6 @@ body {
   box-shadow: 0 6px 20px rgba(57, 255, 20, 0.2);
 }
 
-/* Event Card Image & Date Box */
 .event-img {
   height: 200px;
   object-fit: cover;
@@ -108,7 +107,6 @@ body {
   font-size: 0.85rem;
 }
 
-/* Organizer Banner & Footer */
 .organizer-banner {
   background-color: #1C1C21;
 }
