@@ -1,11 +1,10 @@
-/* Custom Theme Colors: Black, Neon Green & Dark Grey */
 :root {
-  --bs-primary: #39FF14;        /* Neon Green */
+  --bs-primary: #39FF14;        
   --bs-primary-rgb: 57, 255, 20;
-  --bs-secondary: #00F5D4;      /* Neon Cyan */
+  --bs-secondary: #00F5D4;      
   --bs-secondary-rgb: 0, 245, 212;
-  --bs-light: #18181B;          /* Dark Grey */
-  --bs-dark: #09090B;           /* Pitch Black */
+  --bs-light: #18181B;          
+  --bs-dark: #09090B;           
 }
 
 body {
@@ -13,7 +12,6 @@ body {
   color: #F4F4F5;
 }
 
-/* Override Text & Background Colors */
 .text-primary { color: var(--bs-primary) !important; }
 .text-secondary { color: var(--bs-secondary) !important; }
 .text-muted { color: #A1A1AA !important; }
@@ -22,7 +20,6 @@ body {
 .bg-primary { background-color: var(--bs-primary) !important; color: #09090B !important; }
 .bg-secondary { background-color: var(--bs-secondary) !important; color: #09090B !important; }
 
-/* Dark Grey Cards with Subtle Border */
 .card {
   background-color: #1C1C21;
   color: #F4F4F5;
@@ -34,7 +31,6 @@ body {
   box-shadow: 0 0 20px rgba(57, 255, 20, 0.15);
 }
 
-/* Custom Neon Buttons & Hover Glow */
 .btn-primary {
   background-color: var(--bs-primary);
   border-color: var(--bs-primary);
@@ -82,7 +78,6 @@ body {
   box-shadow: 0 0 18px rgba(57, 255, 20, 0.6);
 }
 
-/* Hover Lift Effect on Category & Event Cards */
 .category-card,
 .event-card {
   transition: 0.25s ease;
